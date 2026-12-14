@@ -388,6 +388,42 @@ a {
   }
 }
 
+/* ===== 商品ページの説明文 ===== */
+.item-intro {
+  max-width: 680px;
+  margin: 80px auto 0;
+  text-align: left;
+}
+.item-intro h2 {
+  text-align: center;
+  font-family: var(--font-jp);
+  font-weight: 300;
+  font-size: 1.05rem;
+  letter-spacing: 0.12em;
+  color: #4a3f3a;
+  margin-bottom: 24px;
+}
+.item-intro p {
+  font-family: var(--font-jp);
+  font-weight: 300;
+  font-size: 0.88rem;
+  line-height: 2;
+  letter-spacing: 0.05em;
+  color: #4a3f3a;
+  margin-bottom: 16px;
+}
+.item-intro .item-intro-links {
+  font-size: 0.8rem;
+  color: #9c8880;
+}
+.item-intro a {
+  color: #4a3f3a;
+  border-bottom: 1px solid #c9b8ae;
+}
+@media (max-width: 768px) {
+  .item-intro { margin-top: 56px; }
+}
+
 /* ===== お客様の声 ===== */
 .voice {
   background: var(--color-white);
